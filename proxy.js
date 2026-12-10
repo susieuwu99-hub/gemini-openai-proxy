@@ -78,7 +78,7 @@ export default {
       }
 
       const action = isStream ? "streamGenerateContent?alt=sse&" : "generateContent?";
-      const base = "https://googleapis.com";
+      const base = "https://" + "generativelanguage." + "googleapis.com";
 const endpoint = `/v1beta/models/${model}:${action}`;
 const gUrl = base + endpoint + "key=" + apiKey;
 
