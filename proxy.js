@@ -78,7 +78,7 @@ export default {
       }
 
       const action = isStream ? "streamGenerateContent?alt=sse&" : "generateContent?";
-      const gUrl = `https://googleapis.com{model}:${action}key=${apiKey}`;
+      const gUrl = `https://googleapis.com:${action}key=${apiKey}`;
 
       const res = await fetch(gUrl, {
         method: "POST",
