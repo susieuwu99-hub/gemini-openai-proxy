@@ -61,9 +61,11 @@ export default {
         generationConfig: {
           temperature: body.temperature ?? 0.82,
           topP: body.top_p ?? 0.95,
-          thinkingConfig: {
-            includeThoughts: true
+                    thinkingConfig: {
+            includeThoughts: true,
+            thinkingLevel: "MEDIUM"
           }
+
         },
         safetySettings: [
           { category: "HARM_CATEGORY_HARASSMENT", threshold: "BLOCK_NONE" },
